@@ -26,3 +26,10 @@ Excel (formulas: `AVERAGEIF`, `COUNTIF`, `IF`, `SUM`, `AVERAGE`, `MAX`, `MIN`), 
 
 ## Data note
 All data in this project is an **illustrative sample dataset** created by the author to model this business idea. It is not data from any real company.
+
+## Listen to project podcast Open interactive version (ask questions live) 
+https://notebooklm.google.com/notebook/eb10bd44-472b-4321-8747-bc25d13751d5/artifact/cbcb7ffa-9936-4462-9265-690c2e6197d9?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1_
+
+## [Watch the project video overview]
+https://notebooklm.google.com/notebook/eb10bd44-472b-4321-8747-bc25d13751d5/artifact/7ae955b0-f605-4104-9279-1157d8244a6c?utm_source=nlm_web_share&utm_medium=google_oo&utm_campaign=art_share_1&utm_content=&utm_smc=nlm_web_share_google_oo_art_share_1_
+
