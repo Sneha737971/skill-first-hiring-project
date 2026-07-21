@@ -1,0 +1,67 @@
+CROSS-BORDER SKILL-FIRST HIRING MODEL
+A Business Analytics Project by Sneha Rathod
+
+PROBLEM STATEMENT
+Many skilled people in countries like India, China, Japan, and Germany do not get jobs because
+they cannot speak English well, even though their technical and non-technical skills are very
+good. This project analyzes a business model where a company hires people based on their skill
+and knowledge, and matches them with clients who speak the same language, so English is not a
+barrier for employees. Only country managers need to be bilingual (English + local language) to
+coordinate across the company. The company also runs weekend English classes so employees can
+improve over time without it affecting their job.
+
+BUSINESS MODEL SUMMARY
+- The company hires skilled employees regardless of their English level.
+- Employees are grouped by country/language (India-Hindi, India-Kannada, Japan-Japanese,
+  Germany-German, China-Mandarin).
+- Each language group works with clients from the same country/language, removing the need for
+  employees themselves to speak English.
+- Each country group has one bilingual manager (fluent in English + the local language) who
+  handles cross-country coordination, leadership communication, and any rare cross-language
+  client work.
+- A single multilingual HR (or small multilingual HR pool) conducts hiring interviews in each
+  candidate's preferred language, instead of maintaining a separate HR person per language, to
+  keep hiring costs low.
+- Employees get optional weekend English classes (1-2 hours) to grow their career long-term,
+  without this being a requirement to get hired or to keep their job.
+
+DATASET
+A sample dataset of 19 employees was created across 4 countries (India, Japan, Germany, China),
+recording: employee ID, name, country, native language, English level (Basic/Intermediate/
+Fluent), skill score (out of 100), client country, client language, whether the employee's
+language matched the client's language, hiring cost, monthly salary, retention in months, and
+training hours needed.
+
+KEY FINDINGS FROM THE ANALYSIS
+1. Same-language client matching lowers average hiring cost by about 39% (average cost of
+   19,067 for same-language matches versus 31,250 for cross-language matches), mainly because
+   no translator or interpreter overhead is needed.
+2. Retention is linked to English fluency, not skill level. Employees with fluent English
+   stayed an average of 14 months, compared to about 8 months for employees at a basic English
+   level. However, average skill scores were similar across all English levels (around
+   85 to 90 out of 100), showing English proficiency and job skill are independent of each
+   other.
+3. Employees needing more English training (Basic level) required close to 19 hours of
+   training on average, compared to about 8 hours for fluent-level employees.
+4. Across countries, Germany had the highest average hiring cost per employee, followed by
+   Japan, China, and then India, which had the lowest average hiring cost and the largest
+   number of employees in the sample.
+
+WHY THIS MATTERS FOR THE BUSINESS
+Companies that filter candidates mainly on English proficiency shrink their available talent
+pool and pay more for hiring, because they compete for a smaller group of English-fluent
+candidates. A skill-first, same-language-matched hiring model can access a much larger pool of
+skilled workers globally, at a lower average hiring cost, while still offering a path (English
+classes) for employees who want to grow into cross-country or client-facing roles later.
+
+PROJECT DELIVERABLES
+1. An Excel workbook with the raw dataset, formulas (AVERAGEIF, COUNTIF, IF, SUM, AVERAGE, MAX,
+   MIN), a country-wise summary table, and a bar chart comparing average hiring cost by country.
+2. An interactive HTML dashboard presenting the key metrics and insights, viewable in six
+   languages: English, Hindi, Kannada, Japanese, German, and Chinese, so recruiters or teams
+   from different countries can review the analysis in their own language.
+3. This summary document.
+
+NOTE ON DATA
+All data in this project is an illustrative sample dataset created by the author to model this
+business idea. It is not data from any real company.
